@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>고용노동부 주요 업무 안내 포털</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 상단 공식 안내 바 -->
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <span class="gov-flag" aria-hidden="true">🇰🇷</span>
+      <span>이 누리집은 고용노동부의 주요 업무와 대국민 서비스를 한눈에 소개하는 안내 포털입니다.</span>
+    </div>
+  </div>
+
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="고용노동부 주요 업무 포털 홈">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none">
+            <circle cx="18" cy="18" r="16" fill="#0B4EA2" />
+            <path d="M18 7C12.5 7 8 11.5 8 17C8 22.5 12.5 27 18 27C23.5 27 28 22.5 28 17" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="18" cy="17" r="4.5" fill="#E63946" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-sub">대한민국 정부</span>
+          <strong class="brand-title">고용노동부 주요 업무 포털</strong>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#core-tasks">주요 업무</a>
+        <a href="#target-guide">대상별 맞춤 안내</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="#support">민원·상담</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#core-tasks">주요 업무</a>
+      <a href="#target-guide">대상별 맞춤 안내</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#support">민원·상담</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="hero-badge">국민과 함께하는 일터 혁신</span>
+          <h1>일하는 모든 사람이<br />행복하고 안전한 대한민국</h1>
+          <p>
+            일자리 지원부터 근로조건 보호, 산업재해 예방, 고용보험까지<br class="hide-mobile" />
+            고용노동부가 수행하는 핵심 정책과 국민 맞춤 서비스를 쉽고 빠르게 찾아보세요.
+          </p>
+
+          <form class="hero-search" id="searchForm" role="search">
+            <label for="searchInput" class="sr-only">업무 또는 제도 검색</label>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="예: 실업급여, 최저임금, 내일배움카드, 육아휴직, 중대재해"
+              autocomplete="off"
+            />
+            <button type="submit">검색</button>
+          </form>
+
+          <div class="quick-tags" aria-label="추천 검색어">
+            <span>자주 찾는 키워드:</span>
+            <button type="button" class="tag-btn" data-keyword="실업급여">실업급여</button>
+            <button type="button" class="tag-btn" data-keyword="국민취업지원제도">국민취업지원제도</button>
+            <button type="button" class="tag-btn" data-keyword="최저임금">최저임금</button>
+            <button type="button" class="tag-btn" data-keyword="육아휴직">육아휴직</button>
+            <button type="button" class="tag-btn" data-keyword="산업안전">산업안전</button>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="고용노동부 핵심 지표">
+          <div class="stat-card">
+            <span class="stat-label">대표 상담전화</span>
+            <strong class="stat-value">국번없이 1350</strong>
+            <span class="stat-desc">평일 09:00 ~ 18:00 유선 상담</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">통합 고용서비스</span>
+            <strong class="stat-value">고용24</strong>
+            <span class="stat-desc">구직·실업급여·훈련 원스톱</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">핵심 정책 분야</span>
+            <strong class="stat-value">6대 영역</strong>
+            <span class="stat-desc">일자리·근로기준·안전·보험 등</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">권리구제·신고</span>
+            <strong class="stat-value">노동포털</strong>
+            <span class="stat-desc">임금체불·부당해고 온라인 민원</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 업무 6대 영역 -->
+    <section id="core-tasks" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">CORE MISSIONS</span>
+            <h2>고용노동부 6대 주요 업무</h2>
+            <p>분야를 선택하거나 검색어를 입력해 필요한 정책과 지원 제도를 확인하세요.</p>
+          </div>
+          <div class="result-count" id="resultCount">전체 12개 주요 업무</div>
+        </div>
+
+        <div class="category-tabs" role="tablist" aria-label="업무 분야 필터">
+          <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">전체</button>
+          <button type="button" class="tab-btn" data-category="employment" role="tab" aria-selected="false">고용정책·일자리</button>
+          <button type="button" class="tab-btn" data-category="labor" role="tab" aria-selected="false">근로기준·임금</button>
+          <button type="button" class="tab-btn" data-category="safety" role="tab" aria-selected="false">산업안전·보건</button>
+          <button type="button" class="tab-btn" data-category="insurance" role="tab" aria-selected="false">고용보험·안전망</button>
+          <button type="button" class="tab-btn" data-category="training" role="tab" aria-selected="false">직업능력개발</button>
+          <button type="button" class="tab-btn" data-category="relations" role="tab" aria-selected="false">노사협력·권익</button>
+        </div>
+
+        <div class="cards-grid" id="tasksGrid">
+          <!-- JS로 동적 렌더링 -->
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>검색어와 일치하는 업무 안내가 없습니다.</p>
+          <button type="button" class="btn-secondary" id="resetFilterBtn">전체 업무 다시 보기</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 대상별 맞춤 안내 -->
+    <section id="target-guide" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">PERSONALIZED GUIDE</span>
+            <h2>국민 대상별 맞춤 안내</h2>
+            <p>현재 나의 상황에 맞는 고용노동부 핵심 지원 제도를 확인해 보세요.</p>
+          </div>
+        </div>
+
+        <div class="persona-tabs" role="tablist" aria-label="대상별 선택">
+          <button type="button" class="persona-btn active" data-persona="jobseeker" role="tab" aria-selected="true">구직자·취업준비생</button>
+          <button type="button" class="persona-btn" data-persona="worker" role="tab" aria-selected="false">재직자·근로자</button>
+          <button type="button" class="persona-btn" data-persona="employer" role="tab" aria-selected="false">사업주·기업</button>
+          <button type="button" class="persona-btn" data-persona="vulnerable" role="tab" aria-selected="false">청년·육아·중장년</button>
+        </div>
+
+        <div class="persona-panel" id="personaPanel">
+          <!-- JS로 동적 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">FAQ</span>
+            <h2>국민이 자주 묻는 질문</h2>
+            <p>일상에서 가장 궁금해하는 고용·노동 제도를 알기 쉽게 정리했습니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <!-- JS로 동적 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 민원·상담 및 유관기관 안내 -->
+    <section id="support" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">SUPPORT &amp; AGENCIES</span>
+            <h2>민원·상담 및 유관기관 바로가기</h2>
+            <p>도움이 필요할 때 언제든 상담하고 온라인으로 민원을 신청할 수 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="support-grid">
+          <article class="support-card highlight">
+            <span class="support-badge">대표 상담</span>
+            <h3>고용노동부 고객상담센터</h3>
+            <p class="support-phone">1350</p>
+            <p>근로기준, 임금체불, 실업급여, 고용보험 등 고용노동 행정 전반에 대한 전화 상담을 제공합니다.</p>
+          </article>
+
+          <article class="support-card">
+            <span class="support-badge">통합 포털</span>
+            <h3>고용24 (Work24)</h3>
+            <p>구인·구직 등록, 실업급여 신청, 국민내일배움카드 발급, 모성보호 급여 신청을 한곳에서 처리할 수 있습니다.</p>
+            <span class="support-link-hint">주요 서비스: 일자리·훈련·실업급여</span>
+          </article>
+
+          <article class="support-card">
+            <span class="support-badge">안전·산재</span>
+            <h3>안전보건공단 / 근로복지공단</h3>
+            <p>사업장 안전보건 기술지원·교육(안전보건공단) 및 산재보험·고용보험 가입·보상 업무(근로복지공단)를 지원합니다.</p>
+            <span class="support-link-hint">주요 서비스: 산재예방·산재보상</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-title">고용노동부 주요 업무 안내 포털</strong>
+        <p class="footer-meta">세종특별자치시 한누리대로 422 정부세종청사 11동 | 대표전화: 국번없이 1350</p>
+        <p class="footer-copy">본 페이지는 고용노동부 주요 업무를 국민에게 알기 쉽게 소개하기 위해 제작된 정보전달 포털입니다.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#core-tasks">주요 업무</a>
+        <a href="#target-guide">맞춤 안내</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">민원·상담</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 상세 보기 모달 -->
+  <div class="modal-backdrop" id="taskModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="닫기">&times;</button>
+      <span class="modal-category" id="modalCategory"></span>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-details" id="modalDetails"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
